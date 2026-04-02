@@ -1,0 +1,5 @@
+export * from './doctor'
+export * from './Patient'
+export * from './Appointment'
+export * from './Department'
+export * from './Specialization'
